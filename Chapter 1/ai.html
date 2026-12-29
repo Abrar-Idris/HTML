@@ -1,0 +1,186 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+
+   
+</head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Website</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f4f8;
+        }
+
+        /* Header */
+        header {
+            background: #1e293b;
+            color: white;
+            padding: 20px 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            font-size: 26px;
+        }
+
+        #clock {
+            font-size: 22px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+
+        /* Main Content */
+        .container {
+            text-align: center;
+            margin: 80px auto;
+            padding: 30px;
+        }
+
+        .container h2 {
+            font-size: 32px;
+            color: #1e293b;
+            margin-bottom: 15px;
+        }
+
+        .container p {
+            color: #64748b;
+            margin-bottom: 30px;
+        }
+
+        /* Links */
+        .links a {
+            display: inline-block;
+            text-decoration: none;
+            background: #2563eb;
+            color: white;
+            padding: 12px 25px;
+            margin: 10px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .links a:hover {
+            background: #1e40af;
+            transform: translateY(-4px);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            background: #1e293b;
+            color: white;
+            padding: 15px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My Website</h1>
+        <div id="clock">00:00:00</div>
+    </header>
+
+    <div class="container">
+        <h2>Welcome to My Website</h2>
+        <p>Visit your favourite websites using the links below.</p>
+
+        <div class="links">
+            <a href="https://www.google.com" target="_blank">Google</a>
+
+            <a href="https://www.facebook.com" target="_blank">Facebook</a>
+
+            <a href="https://www.instagram.com" target="_blank">Instagram</a>
+
+            <a href="https://www.youtube.com" target="_blank">YouTube</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 My Website | All Rights Reserved</p>
+    </footer>
+
+    <script>
+        function updateClock() {
+            const now = new Date();
+
+            const time = now.toLocaleTimeString('en-IN', {
+                hour12: true
+            });
+
+            document.getElementById("clock").textContent = time;
+        }
+
+        updateClock();
+        setInterval(updateClock, 1000);
+    </script>
+
+</body>
+</html>
+
+
+<body>
+
+    <header>
+        <h1>My Website</h1>
+        <div id="clock">00:00:00</div>
+    </header>
+
+    <div class="container">
+        <h2>Welcome to My Website</h2>
+        <p>Visit your favourite websites using the links below.</p>
+
+        <div class="links">
+            <a href="https://www.google.com" target="_blank">Google</a>
+
+            <a href="https://www.facebook.com" target="_blank">Facebook</a>
+
+            <a href="https://www.instagram.com" target="_blank">Instagram</a>
+
+            <a href="https://www.youtube.com" target="_blank">YouTube</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 My Website | All Rights Reserved</p>
+    </footer>
+
+    <script>
+        function updateClock() {
+            const now = new Date();
+
+            const time = now.toLocaleTimeString('en-IN', {
+                hour12: true
+            });
+
+            document.getElementById("clock").textContent = time;
+        }
+
+        updateClock();
+        setInterval(updateClock, 1000);
+    </script>
+
+</body>
+</html>

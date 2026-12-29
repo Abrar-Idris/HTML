@@ -1,0 +1,88 @@
+<!-- create a website which has your 5 top used 
+ websites bookmarked.
+ the links should open in a tab -->
+
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>link of 5 top used website</title>
+    <style>
+
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+/* Heading */
+h1 {
+    color: #1e293b;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+/* Container */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Links */
+.container a {
+    text-decoration: none;
+    color: white;
+    background-color: #2563eb;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.container a:hover {
+    background-color: #1e40af;
+    transform: translateY(-5px);
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 26px;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .container a {
+        width: 200px;
+    }
+}
+
+    </style>
+ </head>
+ <body>
+    <h1>Youre favorite website</h1>
+    <a href="https://www.google.com/" target="_blank">Google</a>
+    <a href="https://www.facebook.com/" target="_blank">facebook</a>
+    <a href="https://www.instagram.com/" target="_blank">instgram</a>
+    <a href="https://github.com/" target="_blank">github</a>
+    <a href="https://www.youtube.com/" target="_blank">youtube</a>
+
+ </body>
+ </html>
